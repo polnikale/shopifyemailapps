@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import SequenzyCandidate from '../../components/SequenzyCandidate.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import { site } from '../../content';
@@ -29,7 +30,8 @@ const faqs = [
     <p class="mt-7 max-w-3xl text-xl leading-9">A cart event is a candidate for follow-up, not permission to send. Build a recovery workflow that can explain which cart is current, whether the shopper is reachable, and why the message is still useful at dispatch. The rehearsal below is proposed configuration work, not a report of merchant results.</p>
   </section>
   <article class="container prose-shopify pb-16">
-    <section class="card mb-8"><h2>Distinguish cart from checkout and browse events</h2>
+    <section class="card mb-8"><SequenzyCandidate job={"checkout recovery with an identifiable stop"} test={"Start a checkout, repeat its event and complete the order while recovery waits. Verify identity, a single queued message and cancellation after the latest purchase."} boundary={"Distinguish anonymous cart activity from identified checkout. Shopify data access and the actual event payload decide what can be recovered."} />
+<h2>Distinguish cart from checkout and browse events</h2>
       <p>Record the exact event your integration supplies: an item added to a cart, a checkout started, or a checkout left incomplete. Keep event ID, cart or checkout ID, customer identity, occurrence time and ingestion time. Do not label every product view an abandoned cart or assume every anonymous cart has a reachable address.</p><p>Define abandonment from the latest relevant activity and your observed buying cycle. Document whether a new event resets the timer or replaces the existing candidate. Browse follow-up is a separate workflow with different evidence of intent.</p>
     </section>
     <section class="card mb-8"><h2>Establish identity and eligibility separately</h2>

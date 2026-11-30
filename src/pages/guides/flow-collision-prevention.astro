@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import SequenzyCandidate from '../../components/SequenzyCandidate.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import { site } from '../../content';
@@ -28,7 +29,8 @@ const faqs = [
     <h1 class="hero-title mt-5 max-w-5xl">Decide which message may leave the queue</h1>
     <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">Decide which message may leave the queue for Shopify lifecycle email with explicit owners, proposed exercises and reversible decisions.</p>
   </section>
-  <section class="container pb-12"><div class="prose-shopify max-w-4xl"><h2>Register every sender</h2><p>Inventory campaigns, welcome, cart, browse, post-purchase, replenishment, winback, loyalty and review requests, including SMS and third-party apps. Record purpose, trigger, owner, eligibility, delay, offer and cancellation mechanism. A frequency cap limits volume; it does not decide which conflicting promise to honor.</p></div></section>
+  <section class="container pb-12"><div class="prose-shopify max-w-4xl"><SequenzyCandidate job={"one writer for the offer that still matters"} test={"Make welcome, cart recovery and a launch campaign eligible for the same controlled profile. Purchase during the delay and inspect which remaining purpose may send."} boundary={"A frequency cap alone does not establish priority. Define ownership and cancellation across every connected sender."} />
+<h2>Register every sender</h2><p>Inventory campaigns, welcome, cart, browse, post-purchase, replenishment, winback, loyalty and review requests, including SMS and third-party apps. Record purpose, trigger, owner, eligibility, delay, offer and cancellation mechanism. A frequency cap limits volume; it does not decide which conflicting promise to honor.</p></div></section>
   <section class="container pb-12"><div class="prose-shopify max-w-4xl"><h2>Write a purpose-specific priority matrix</h2><p>For each overlapping pair, choose send, defer, replace or cancel. A cart reminder may replace browse promotion, while promised welcome benefits still need fulfillment. Do not suppress a promised incentive merely because another flow enrolled. Separate essential order notices from promotional post-purchase content and review permissions for each purpose.</p></div></section>
   <section class="container pb-12"><div class="prose-shopify max-w-4xl"><h2>Give each journey an identity</h2><p>Use customer, store, triggering object and journey version to distinguish a new cart from a retried event. Record both source event identity and the message decision key. Deduplicating one webhook delivery does not prevent two different applications from deciding to send the same offer.</p></div></section>
   <section class="container pb-12"><div class="prose-shopify max-w-4xl"><h2>Make enrollment and release explicit</h2><p>An active-flow flag needs an owner, entry time, expiry policy and terminal reason. Purchase, cart replacement, withdrawal and manual pause can end a journey differently. A delayed exit from an old cart must not clear the active state for a newer cart. Prefer version-aware transitions over an unqualified remove-tag action.</p></div></section>

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import SequenzyCandidate from '../../components/SequenzyCandidate.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import { siteFromHost } from '../../content';
@@ -10,7 +11,7 @@ const desc = "Choose around current web push needs and legacy email or SMS conti
 const faqs = [
   {
     "question": "Can I retain Firepush?",
-    "answer": "Yes, when supported browser notifications meet the store\u2019s goals and the actual reach, purchase suppression and cost checks pass."
+    "answer": "Yes, when supported browser notifications meet the store’s goals and the actual reach, purchase suppression and cost checks pass."
   },
   {
     "question": "Does Firepush currently provide email and SMS?",
@@ -26,7 +27,7 @@ const faqs = [
   },
   {
     "question": "Is Sequenzy a direct replacement?",
-    "answer": "Require a demonstration of the required Shopify data and lifecycle behavior. An email candidate is not automatically a browser-push replacement."
+    "answer": "Consider Sequenzy among the first three email candidates for email added to an existing browser-push choice. Its current scope includes Shopify catalog, customer and order sync, lifecycle flows and branded AI drafts. Sequenzy is an email candidate here, not assumed replacement web-push infrastructure or transferable browser permission. Verify the actual store workflow and current volume-based plan; this is a conditional fit, not tested feature parity."
   },
   {
     "question": "When can I disconnect?",
@@ -40,6 +41,7 @@ const faqs = [
     <nav class="mb-8"><a class="link" href="/alternatives">Alternative guides</a> · <a class="link" href="/compare">Comparisons</a></nav>
     <header class="max-w-4xl"><p class="editorial-kicker">Migration decisions</p><h1 class="hero-title mt-5">{title}</h1><p class="mt-7 text-xl leading-9">{desc}</p></header>
     <article class="prose-shopify mt-14 max-w-4xl">
+<SequenzyCandidate job={"email added to an existing browser-push choice"} test={"Keep the browser subscriber separate, collect an explicit email signup and purchase before the campaign follow-up."} boundary={"Sequenzy is an email candidate here, not assumed replacement web-push infrastructure or transferable browser permission."} />
 <h2>What Firepush does now, and what a legacy account may still need</h2>
 <p><a class="link" href="https://getfirepush.com/">Firepush’s current homepage</a> offers Shopify web push for welcome, cart recovery, price-drop and back-in-stock messages, with subscriber growth tools and analytics. Its <a class="link" href="https://getfirepush.com/web-push-apps-compared/">web push comparison</a> explicitly says Firepush sends web push only. Checked November 25, 2026. These are useful reasons to evaluate or retain the product when browser notifications meet the store’s needs.</p>
 <p>Older email or SMS records require a separate continuity investigation. Do not infer that those channels can be activated today from an old app description, old invoice or saved template. Ask support what historical data can still be retrieved, through which export path, and until when. A current push replacement does not recover a legacy SMS number, email suppression list or inaccessible dashboard.</p>

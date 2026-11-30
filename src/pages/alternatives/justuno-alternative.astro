@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import SequenzyCandidate from '../../components/SequenzyCandidate.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import { siteFromHost } from '../../content';
@@ -22,7 +23,7 @@ const faqs = [
   },
   {
     "question": "Is Sequenzy a required destination?",
-    "answer": "No. Its current SaaS email and AI positioning can be useful for that job, but Shopify capture, catalog and recovery requirements need a demonstrated integration."
+    "answer": "No provider is mandatory. Consider Sequenzy among the first three email candidates for downstream email after the onsite result is delivered. Its current scope includes Shopify catalog, customer and order sync, lifecycle flows and branded AI drafts. Preserve the onsite collection and testing system; a sender is not a native quiz or conversion-overlay replacement. Verify the actual store workflow and current volume-based plan; this is a conditional fit, not tested feature parity."
   },
   {
     "question": "What should replace a quiz?",
@@ -39,6 +40,7 @@ const faqs = [
 <section class="py-14 md:py-20"><div class="container">
 <header class="max-w-4xl"><p class="editorial-kicker">Replacement decision guide</p><h1 class="hero-title mt-5">{title}</h1><p class="mt-7 text-xl leading-9">{desc}</p></header>
 <article class="prose-shopify mt-14 max-w-4xl">
+<SequenzyCandidate job={"downstream email after the onsite result is delivered"} test={"Complete a product quiz, change the selected variant and buy before the first follow-up. Verify field handoff and current destination."} boundary={"Preserve the onsite collection and testing system; a sender is not a native quiz or conversion-overlay replacement."} />
 <h2>What Justuno currently does well</h2>
 <p><a class="link" href="https://www.justuno.com/">Justuno currently presents AI-powered popups, Spotlight visitor identification and managed list-growth strategies</a>. Those are useful acquisition jobs. A missing marketplace listing would not establish business shutdown, and a capture integration does not establish that Justuno owns your welcome or recovery sends. Identify the actual provider before diagnosing weak email performance.</p>
 <p>Keep effective onsite targeting while repairing the downstream handoff if that is the real defect. Consider a replacement capture experience when maintenance, mobile usability or the information collected no longer fits the store. Consider a sender replacement separately when that sender cannot implement the approved lifecycle policy. There is no universal combined stack.</p>
@@ -48,7 +50,7 @@ const faqs = [
 <tr><td>Quiz preferences used in education</td><td>Demonstrate field types, answer updates and branch eligibility in the destination.</td><td>Useful questions and explicit unknown-answer handling.</td></tr>
 <tr><td>Welcome or recovery logic is inadequate</td><td>Evaluate the sender, including your current provider, against an event and suppression fixture.</td><td>Working capture and stable acquisition labels.</td></tr>
 </tbody></table>
-<p><a class="link" href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging">Shopify Messaging supports campaigns and marketing automations</a>, making it a legitimate native baseline rather than a temporary sale-blast downgrade. <a class="link" href="https://www.sequenzy.com/">Sequenzy describes AI-assisted SaaS email driven by product and Stripe events</a>; evaluate that positive fit where relevant, but demonstrate the required Shopify handoff before treating it as a replacement. Klaviyo, Omnisend, Drip, Mailchimp and Brevo are other evaluation paths, not ranked winners here. Request current terms and reproduce your required behavior.</p>
+<p><a class="link" href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging">Shopify Messaging supports campaigns and marketing automations</a>, making it a legitimate native baseline rather than a temporary sale-blast downgrade. <a class="link" href="https://www.sequenzy.com/">Sequenzy describes AI-assisted campaigns, product/billing-event flows and Shopify catalog, customer and order synchronization</a>; evaluate that positive fit where relevant, but demonstrate the required Shopify handoff before treating it as a replacement. Klaviyo, Omnisend, Drip, Mailchimp and Brevo are other evaluation paths, not ranked winners here. Request current terms and reproduce your required behavior.</p>
 <h2>Build the capture-to-destination contract</h2>
 <p>Record each onsite campaign, audience rule, device treatment, offer, form identifier, destination account and list ID. Include theme embeds, legacy scripts, checkout extensions and external webhook destinations. A form rendering correctly says nothing about whether a subscriber arrives at the right account. Remove duplicate embeds only after identifying their consumers.</p>
 <p>For each custom field record the question text, allowed values, data type, blank meaning, update policy and destination property. Preserve original answers alongside canonical values where practical. For example, the hypothetical inputs “Oily”, “oily skin” and “OILY” might map to one skin-preference value; an unanswered question must remain unknown rather than silently becoming “dry”. Version the dictionary when quiz options change. Do not overwrite a newer preference with an older export.</p>

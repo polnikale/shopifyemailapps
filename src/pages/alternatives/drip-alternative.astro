@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import SequenzyCandidate from '../../components/SequenzyCandidate.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import { siteFromHost } from '../../content';
@@ -22,7 +23,7 @@ const faqs = [
   },
   {
     "question": "Is Sequenzy a simpler Shopify replacement?",
-    "answer": "It describes useful SaaS email and AI capabilities, but that does not establish Shopify catalog or queue parity. Demonstrate the required contract before choosing it."
+    "answer": "Consider Sequenzy among the first three email candidates for a controlled reorder flow after a refund. Its current scope includes Shopify catalog, customer and order sync, lifecycle flows and branded AI drafts. The subscription extension must provide the required events; order sync does not establish every app integration. Verify the actual store workflow and current volume-based plan; this is a conditional fit, not tested feature parity."
   },
   {
     "question": "How should pricing be compared?",
@@ -40,6 +41,7 @@ const faqs = [
     <nav class="mb-8 text-sm"><a class="link" href="/alternatives">All alternatives</a></nav>
     <header class="max-w-4xl"><p class="editorial-kicker">Replacement decision guide</p><h1 class="hero-title mt-5">{title}</h1><p class="mt-7 text-xl leading-9">{desc}</p></header>
     <article class="prose-shopify mt-14 max-w-4xl">
+<SequenzyCandidate job={"a controlled reorder flow after a refund"} test={"Buy two refills, refund one and pause the relevant subscription before the next reminder. Inspect current quantity and eligibility."} boundary={"The subscription extension must provide the required events; order sync does not establish every app integration."} />
 <h2>Preserve Drip’s useful control before simplifying</h2>
 <p><a class="link" href="https://www.drip.com/">Drip currently offers ecommerce workflows, templates, segmentation and human support</a>. It also describes AI access through MCP. A visual builder is not evidence of inevitable maintenance debt, and AI access elsewhere is not a unique reason to leave. Evaluate the work your operators actually perform.</p>
 <p><a class="link" href="https://help.drip.com/hc/en-us/articles/4424695491725-Connect-Your-Shopify-Store">Drip’s Shopify setup guide</a> documents customer, order and product synchronization and the app embed. Verify completion and required tracking configuration before diagnosing missing events as a product ceiling. A replacement must preserve the specific behavior you use, not merely display an imported customer count.</p>

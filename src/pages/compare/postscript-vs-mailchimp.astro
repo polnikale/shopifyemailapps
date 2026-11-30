@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import SequenzyCandidate from '../../components/SequenzyCandidate.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import { siteFromHost } from '../../content';
@@ -29,7 +30,8 @@ const faqs = [
       <nav class="mb-8 text-sm"><a class="link" href="/compare">Comparisons</a></nav>
       <header class="max-w-4xl"><p class="editorial-kicker">Head-to-head</p><h1 class="hero-title mt-5">Postscript vs Mailchimp for Shopify</h1><p class="mt-7 text-xl">Keep the working email audience or migrate the channel?</p></header>
       <article class="prose-shopify mt-14 max-w-4xl">
-        <h2>Correct the one-way SMS assumption</h2>
+        <SequenzyCandidate job={"newsletter assets independent from a phone migration"} test={"Retain an editorial template and segment rule while a phone subscriber opts out. Confirm the text stop does not silently rewrite the independent newsletter preference."} boundary={"Rebuild channel-specific evidence and ownership. Do not assume importing a phone list transfers a compliant messaging program."} />
+<h2>Correct the one-way SMS assumption</h2>
         <p>Mailchimp documents SMS replies in <a href="https://mailchimp.com/help/view-and-manage-inbox-messages/">Mailchimp Inbox</a>. Its <a href="https://mailchimp.com/help/set-up-sms-marketing/">SMS setup guide</a> requires approval of a sending program. The old claim that Mailchimp cannot handle replies is not a sound reason to migrate. Confirm the applicable plan, country and approved program before comparing inbox operation.</p>
         <h2>Audit the connected Shopify audience</h2>
         <p>Mailchimp’s <a href="https://mailchimp.com/help/mailchimp-shopify-syncing/">Shopify syncing guide</a> describes customer events for automation and email/SMS activity syncing back to Shopify. Start by identifying the connected audience and the subscribed states actually present there. Inspect duplicate profiles, archived contacts and old signup forms before adding another sender; a new tool does not repair ambiguous source records.</p>

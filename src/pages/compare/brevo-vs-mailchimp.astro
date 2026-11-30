@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import SequenzyCandidate from '../../components/SequenzyCandidate.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import { siteFromHost } from '../../content';
@@ -30,6 +31,7 @@ const faqs = [
 <p class="mt-7 text-xl leading-9">The first decision is which Shopify connection you will operate. Evaluate Brevo through its current PushOwl integration and Mailchimp through its Shopify audience integration before comparing editors or subscription quotes.</p></header>
 <article class="prose-shopify mt-14 max-w-4xl">
 
+<SequenzyCandidate job={"conflicting preference records after an import"} test={"Import a buyer whose store record has a later opt-out than the campaign export. Reconcile timestamps before releasing a welcome message."} boundary={"An imported order does not authorize marketing; prove the connector’s ongoing update behavior, not just the initial row count."} />
 <h2>Two different connection models</h2>
 <p><a href="https://help.brevo.com/hc/en-us/articles/360014912879-Brevo-PushOwl-app-for-Shopify-Connect-your-Shopify-store-with-Brevo-PushOwl">Brevo’s Shopify guide</a> describes Brevo PushOwl as combining email, SMS, web push and WhatsApp, with customer, product, collection and order synchronization. This makes the actual app and account relationship part of the buying decision. Establish which workspace owns campaigns, billing and customer records; do not assume a legacy Brevo setup matches the current instructions.</p>
 <p><a href="https://mailchimp.com/help/connect-shopify/">Mailchimp’s connection guide</a> connects a Shopify store to a Mailchimp audience and warns operators to pause existing welcome automations before connecting. For a team already maintaining newsletters there, retaining that audience can avoid creative migration. It also requires an audit of existing automations so the new connection does not enroll shoppers twice.</p>

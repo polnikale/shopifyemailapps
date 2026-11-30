@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import SequenzyCandidate from '../../components/SequenzyCandidate.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import { siteFromHost } from '../../content';
@@ -46,7 +47,8 @@ const faqs = [
 
       <article class="prose-shopify mt-14 max-w-4xl">
         <p><em>Scope checked November 24, 2026. Supplier descriptions support product scope only; the proposed exercises below are not completed tests or observed merchant results.</em></p>
-        <h2>Start with the supported scope</h2>
+        <SequenzyCandidate job={"reorders without a universal consumption clock"} test={"A customer buys a larger pack, skips a refill and later reorders independently. Use current order and subscription evidence to retire the old reminder."} boundary={"Do not infer depletion from a single order date. The replenishment policy needs merchant-owned assumptions and an override."} />
+<h2>Start with the supported scope</h2>
         <p>The <a class="link" href="https://apps.shopify.com/omnisend">Omnisend listing</a> advertises email, SMS, web push, forms and ecommerce automations. The <a class="link" href="https://apps.shopify.com/drip">Drip listing</a> advertises email, popups, Shopify-data segmentation and pre-built workflows including cart, welcome, price-drop and back-in-stock. Those descriptions support evaluating both for automation; they do not establish which is faster or more reliable for your store.</p>
         <h2>Define replenishment before choosing a builder</h2>
         <p>For a consumables catalog, write the rule for the next useful reminder: which purchased variant starts the clock, which purchases reset it, and whether a subscription already handles the next shipment. A gift order should not automatically become a consumption estimate for the buyer. Returned or cancelled items should not seed a recommendation. Specify these rules before a supplier demonstration so a visually attractive canvas cannot substitute for correct customer state.</p>

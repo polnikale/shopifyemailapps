@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import SequenzyCandidate from '../../components/SequenzyCandidate.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import { siteFromHost } from '../../content';
@@ -30,6 +31,7 @@ const faqs = [
 <p class="mt-7 text-xl leading-9">Both candidates deserve an actual workflow evaluation. For a repeat-purchase store, the useful distinction is whether historical predictions change a marketing decision or an operator needs explicit product-specific rules that another person can audit.</p></header>
 <article class="prose-shopify mt-14 max-w-4xl">
 
+<SequenzyCandidate job={"coffee orders with different refill intervals"} test={"A buyer orders two bag sizes and later starts a subscription. Update the refill prompt from current line items and exclude the subscription-managed delivery."} boundary={"Consumption intervals and subscription status need authoritative inputs; catalog sync does not infer how quickly a household uses coffee."} />
 <h2>Separate data eligibility from feature availability</h2>
 <p><a href="https://help.klaviyo.com/hc/en-us/articles/360020919731">Klaviyo’s predictive analytics guide</a> describes eligibility conditions, including at least 500 purchasing customers and 180 days of order history. A new store cannot infer that predictions will be usable merely because it buys a plan. Review the full current conditions in the account, including recent orders and repeat-purchase history. A prediction is an estimate, not a guaranteed replenishment date for a specific SKU.</p>
 <p><a href="https://help.drip.com/hc/en-us/articles/4424702569357-Getting-Started-with-Workflows">Drip’s workflow guide</a> uses triggers, decisions and goals, including Shopify order-based entry. That supports a rule-driven evaluation. It does not prove the editor will be easier for your team or that custom subscription and consumption fields already exist in Shopify.</p>
